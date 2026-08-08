@@ -1,4 +1,4 @@
-DEMO : apps-absensi-blue.vercel.app
+DEMO : https://apps-absensi-blue.vercel.app
 
 Frontend (Flutter) scaffold
 
