@@ -1,5 +1,5 @@
 DEMO : https://apps-absensi-blue.vercel.app
-
+Backend : Not yet hosted / belum dihosting
 Frontend (Flutter) scaffold
 
 Quick start:
